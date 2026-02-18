@@ -85,5 +85,4 @@ If you want, I can:
 - write a **workshop agenda**
 - make it **enterprise-clean** or **extra beginner-friendly**
 
-Just tell me the vibe 😄
 ---
